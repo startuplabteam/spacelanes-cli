@@ -1,0 +1,21 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        default: https://www.spacelanes.com
+        description: SpaceLanes Clearinghouse API endpoint
+      apiKey:
+        type: string
+        description: Optional API key (all 46 public orbital MCP tools work with zero API key)
+  commandFunction: |-
+    (config) => ({
+      command: 'spacelanes',
+      args: [
+        ...(config.baseUrl ? ['--base-url', config.baseUrl] : []),
+        ...(config.apiKey ? ['--api-key', config.apiKey] : []),
+        'mcp'
+      ]
+    })

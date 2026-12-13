@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacelanes"
+version = "5.5.0"
+description = "SpaceLanes — The Orbital Debris Clearinghouse: Zero-dependency Python SDK, CLI, Blind Ephemeris Escrow, Lloyd's Underwriting Certificates, NASA CARA Foster-Alfano 2D Pc, Space-Track/TraCSS sidecar, and 46-tool stdio MCP bridge."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "SpaceLanes LLC", email = "will@spacelanes.com" }]
+keywords = ["space", "orbital-mechanics", "ssa", "stm", "cdm", "ccsds", "spacetrack", "tracss", "mcp", "satellite", "underwriting"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.spacelanes.com"
+Repository = "https://github.com/startuplabteam/spacelanes-cli"
+Documentation = "https://www.spacelanes.com/developers"
+Underwriting = "https://www.spacelanes.com/underwriting"
+Partners = "https://www.spacelanes.com/partners"
+
+[project.scripts]
+spacelanes = "spacelanes.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["spacelanes*"]

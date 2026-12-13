@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.startuplabteam/spacelanes-cli",
+  "title": "SpaceLanes Orbital Debris Clearinghouse",
+  "description": "46 free zero-API-key MCP tools for orbital conjunction screening (NASA CARA Foster-Alfano 2D Pc), blind ephemeris escrow, Lloyd's space underwriting certificates, FCC 47 CFR 25.114 5-year ODMP packs, and live telemetry across 16,900+ satellites.",
+  "websiteUrl": "https://www.spacelanes.com",
+  "repository": {
+    "url": "https://github.com/startuplabteam/spacelanes-cli",
+    "source": "github"
+  },
+  "version": "5.5.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "spacelanes",
+      "version": "5.5.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.spacelanes.com/api/v1/mcp"
+    }
+  ]
+}
